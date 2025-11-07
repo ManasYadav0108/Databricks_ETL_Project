@@ -42,7 +42,3 @@ df = spark.read.format("parquet")\
             .load(f"abfss://bronze@databricksete.dfs.core.windows.net/{p_file_name}")
 
 display(df)
-
-# COMMAND ----------
-
-
